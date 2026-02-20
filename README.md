@@ -9,7 +9,7 @@ OpenClaw turns Claude into a 24/7 personal AI assistant — persistent memory, t
 Open a fresh **Claude Code** terminal and paste this:
 
 ```
-Read https://raw.githubusercontent.com/khaip-cao/openclaw-setup/main/PROMPT.md and follow every step. Ask me for my OpenRouter API key when you need it.
+Read https://raw.githubusercontent.com/khaip-cao/openclaw-setup/main/openclaw-setup.md and follow every step. Ask me for my OpenRouter API key when you need it.
 ```
 
 That's it. The agent will walk you through installation, security hardening, and first-run setup.
@@ -48,8 +48,8 @@ That's it. The agent will walk you through installation, security hardening, and
 ## What's Inside
 
 ```
-├── README.md       ← You're here
-├── PROMPT.md       ← The setup prompt (paste into Claude Code)
+├── README.md             ← You're here
+├── openclaw-setup.md     ← The setup prompt (paste into Claude Code)
 └── config/
     ├── ai.openclaw.gateway.plist    ← LaunchAgent template
     ├── ai.openclaw.watchdog.plist   ← Watchdog LaunchAgent
